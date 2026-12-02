@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 16:04",
+  "generatedAt": "2026-12-02 17:43",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -120,15 +120,6 @@
       "updatedAt": "2026-11-24"
     },
     {
-      "id": "SOE249",
-      "title": "全力稳定重点行业用工！多渠道...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/DA5R4VOf5Avzgjx-ojPIsQ",
-      "status": "open",
-      "updatedAt": "2026-11-19"
-    },
-    {
       "id": "SOE210",
       "title": "华润集团2027届校园招聘正式启动",
       "tag": "国企·央企",
@@ -165,6 +156,15 @@
       "updatedAt": "2026-11-09"
     },
     {
+      "id": "SOE264",
+      "title": "最高人民法院发布人民法院治理...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/T1VNojwdQxyALOLnR_0GoA?poc_token=HA9oD2ujJrpcc_O_yQomcBI04_7Do6nl2_nxOipu",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
       "id": "SOE225",
       "title": "甘肃电投集团2027届秋季校园招聘",
       "tag": "国企·央企",
@@ -172,6 +172,15 @@
       "url": "https://mp.weixin.qq.com/s/Wj4MbUFr3THDlgyg4hd1Ww",
       "status": "open",
       "updatedAt": "2026-11-04"
+    },
+    {
+      "id": "SOE265",
+      "title": "规范工程技术人员继续教育机构...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/-pC5KhF0zOAs5ZDYlLbdFw",
+      "status": "open",
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "SOE253",
@@ -262,6 +271,15 @@
       "url": "http://www.job.mohrss.gov.cn:80/rdzx/173483.jhtml",
       "status": "open",
       "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "SOE249",
+      "title": "全力稳定重点行业用工！多渠道...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/DA5R4VOf5Avzgjx-ojPIsQ",
+      "status": "open",
+      "updatedAt": "2026-11-19"
     },
     {
       "id": "SOE255",
@@ -433,24 +451,6 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261111_598975.html",
       "status": "open",
       "updatedAt": "2026-11-12"
-    },
-    {
-      "id": "SOE232",
-      "title": "以全面从严治党引领人社事业高...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261106_598131.html",
-      "status": "open",
-      "updatedAt": "2026-11-09"
-    },
-    {
-      "id": "SOE223",
-      "title": "人力资源社会保障部召开深入实...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/BjU4tzY7M38ipKhibZDyHw",
-      "status": "open",
-      "updatedAt": "2026-11-04"
     }
   ]
 }
