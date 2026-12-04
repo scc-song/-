@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-03 22:05",
+  "generatedAt": "2026-12-04 17:22",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
+    {
+      "id": "SOE268",
+      "title": "一图看懂｜从技能、服务、增收...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/QhEP02SFkIibhSR8_DG6Bg",
+      "status": "open",
+      "updatedAt": "2026-12-04"
+    },
     {
       "id": "SOE227",
       "title": "中国储备粮管理集团有限公司2027年度校园招聘公告",
@@ -183,15 +192,6 @@
       "updatedAt": "2026-11-06"
     },
     {
-      "id": "SOE257",
-      "title": "“培养更多高技能人才和大国工...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261124_600678.html",
-      "status": "open",
-      "updatedAt": "2026-11-26"
-    },
-    {
       "id": "SOE260",
       "title": "【新思想引领新征程】为劳动者...",
       "tag": "招聘公告",
@@ -217,6 +217,24 @@
       "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36273764/content.html",
       "status": "open",
       "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "SOE269",
+      "title": "人力资源社会保障部 教育部联...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261202_601986.html",
+      "status": "open",
+      "updatedAt": "2026-12-04"
+    },
+    {
+      "id": "SOE270",
+      "title": "人力资源社会保障部流动管理司...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261202_601982.html",
+      "status": "open",
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "SOE262",
@@ -251,6 +269,15 @@
       "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261125_600912.html",
+      "status": "open",
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "SOE257",
+      "title": "“培养更多高技能人才和大国工...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261124_600678.html",
       "status": "open",
       "updatedAt": "2026-11-26"
     },
@@ -424,33 +451,6 @@
       "url": "https://mp.weixin.qq.com/s/QtyDHgNN4I21i00-87qo_Q",
       "status": "open",
       "updatedAt": "2026-10-08"
-    },
-    {
-      "id": "SOE244",
-      "title": "第24届中国国际人才交流大会在...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261112_599103.html",
-      "status": "open",
-      "updatedAt": "2026-11-13"
-    },
-    {
-      "id": "SOE239",
-      "title": "职引未来—2026年全国城市联合...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261111_599073.html",
-      "status": "open",
-      "updatedAt": "2026-11-12"
-    },
-    {
-      "id": "SOE237",
-      "title": "人力资源社会保障部有关司局负...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261111_599063.html",
-      "status": "open",
-      "updatedAt": "2026-11-12"
     }
   ]
 }
