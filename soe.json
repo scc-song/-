@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 07:43",
+  "generatedAt": "2026-12-07 13:07",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -46,15 +46,6 @@
       "url": "https://mp.weixin.qq.com/s/Uy0p7JCJDkqWIeB43yIlpg",
       "status": "open",
       "updatedAt": "2026-11-26"
-    },
-    {
-      "id": "SOE203",
-      "title": "中国建研院2027校园招聘启动",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/D6vtx0ehlfKcgmqtiToK8Q",
-      "status": "open",
-      "updatedAt": "2026-10-22"
     },
     {
       "id": "SOE252",
@@ -201,6 +192,15 @@
       "updatedAt": "2026-11-26"
     },
     {
+      "id": "SOE271",
+      "title": "中国一汽2027全球博士招聘正式启动",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36294960/content.html",
+      "status": "open",
+      "updatedAt": "2026-12-07"
+    },
+    {
       "id": "SOE220",
       "title": "中国稀土集团2027届秋季校园招聘",
       "tag": "国企·央企",
@@ -271,6 +271,15 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261125_600912.html",
       "status": "open",
       "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "SOE203",
+      "title": "中国建研院2027校园招聘启动",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/D6vtx0ehlfKcgmqtiToK8Q",
+      "status": "open",
+      "updatedAt": "2026-10-22"
     },
     {
       "id": "SOE257",
@@ -442,15 +451,6 @@
       "url": "https://mp.weixin.qq.com/s/CA4yM-j4BCGc4YZ8N64eEA",
       "status": "open",
       "updatedAt": "2026-10-14"
-    },
-    {
-      "id": "SOE188",
-      "title": "中车制动系统有限公司2027届校园招聘",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/QtyDHgNN4I21i00-87qo_Q",
-      "status": "open",
-      "updatedAt": "2026-10-08"
     }
   ]
 }
