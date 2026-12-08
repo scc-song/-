@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08 01:51",
+  "generatedAt": "2026-12-08 13:53",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -102,15 +102,6 @@
       "updatedAt": "2026-10-27"
     },
     {
-      "id": "SOE210",
-      "title": "华润集团2027届校园招聘正式启动",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/f8j44KAJuTkcQa93Q1yysQ",
-      "status": "open",
-      "updatedAt": "2026-10-26"
-    },
-    {
       "id": "SOE224",
       "title": "国家数据集团2026年社会招聘",
       "tag": "国企·央企",
@@ -136,6 +127,15 @@
       "url": "https://mp.weixin.qq.com/s/q-6ZkmVN6T2zPZZAU0yUEQ",
       "status": "open",
       "updatedAt": "2026-11-09"
+    },
+    {
+      "id": "SOE272",
+      "title": "新兴际华集团2027年度校园招聘公告",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/EcJ2ycygTPaxqSvmI3wjcQ",
+      "status": "open",
+      "updatedAt": "2026-12-08"
     },
     {
       "id": "SOE264",
@@ -271,6 +271,15 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261125_600912.html",
       "status": "open",
       "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "SOE210",
+      "title": "华润集团2027届校园招聘正式启动",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/f8j44KAJuTkcQa93Q1yysQ",
+      "status": "open",
+      "updatedAt": "2026-10-26"
     },
     {
       "id": "SOE203",
@@ -440,15 +449,6 @@
       "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
       "url": "https://mp.weixin.qq.com/s/G8yyZiw9Qbgyg4JxRMKNyg",
-      "status": "open",
-      "updatedAt": "2026-10-14"
-    },
-    {
-      "id": "SOE197",
-      "title": "中国航空工业集团法务中心招聘公告",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/CA4yM-j4BCGc4YZ8N64eEA",
       "status": "open",
       "updatedAt": "2026-10-14"
     }
