@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09 01:25",
+  "generatedAt": "2026-12-09 11:01",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -37,6 +37,15 @@
       "url": "https://mp.weixin.qq.com/s/uMtpfG5HpPjzQKjyzAjm-A",
       "status": "open",
       "updatedAt": "2026-11-20"
+    },
+    {
+      "id": "SOE273",
+      "title": "中国南水北调集团水网投资有限公司校园招聘公告",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/OYOHsRJdOdl1urAYAvZ7RQ",
+      "status": "open",
+      "updatedAt": "2026-12-09"
     },
     {
       "id": "SOE256",
@@ -91,15 +100,6 @@
       "url": "https://mp.weixin.qq.com/s/tnNCmGAQKhtVJ0gL6NVJGQ",
       "status": "open",
       "updatedAt": "2026-11-11"
-    },
-    {
-      "id": "SOE213",
-      "title": "中航集团2027届校园招聘",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/_OIWBvIAhEm4gbA4q9LzPA",
-      "status": "open",
-      "updatedAt": "2026-10-27"
     },
     {
       "id": "SOE224",
@@ -273,6 +273,15 @@
       "updatedAt": "2026-11-26"
     },
     {
+      "id": "SOE213",
+      "title": "中航集团2027届校园招聘",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/_OIWBvIAhEm4gbA4q9LzPA",
+      "status": "open",
+      "updatedAt": "2026-10-27"
+    },
+    {
       "id": "SOE210",
       "title": "华润集团2027届校园招聘正式启动",
       "tag": "国企·央企",
@@ -442,15 +451,6 @@
       "url": "https://mp.weixin.qq.com/s/C7bC9wLCuKc0YGZ5AOP24g",
       "status": "open",
       "updatedAt": "2026-11-13"
-    },
-    {
-      "id": "SOE196",
-      "title": "中国绿发2027年校园招聘火热启动",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/G8yyZiw9Qbgyg4JxRMKNyg",
-      "status": "open",
-      "updatedAt": "2026-10-14"
     }
   ]
 }
