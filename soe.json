@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10 03:39",
+  "generatedAt": "2026-12-10 19:59",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -84,13 +84,13 @@
       "updatedAt": "2026-10-30"
     },
     {
-      "id": "SOE216",
-      "title": "中国航空工业集团审计派出机构2026年社招、校招正式启动",
-      "tag": "国企·央企",
+      "id": "SOE274",
+      "title": "中国诚通2027届校园招聘正式启动",
+      "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/EMKGbem3gYUWO3M5yrCy_Q",
+      "url": "https://mp.weixin.qq.com/s/PFMgg3IMD2GVTu4wpYMbzA",
       "status": "open",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-10"
     },
     {
       "id": "SOE235",
@@ -183,15 +183,6 @@
       "updatedAt": "2026-11-06"
     },
     {
-      "id": "SOE260",
-      "title": "【新思想引领新征程】为劳动者...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261125_600913.html",
-      "status": "open",
-      "updatedAt": "2026-11-26"
-    },
-    {
       "id": "SOE271",
       "title": "中国一汽2027全球博士招聘正式启动",
       "tag": "招聘公告",
@@ -237,20 +228,20 @@
       "updatedAt": "2026-12-04"
     },
     {
+      "id": "SOE275",
+      "title": "人力资源社会保障部等16部门印...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261208_602689.html",
+      "status": "open",
+      "updatedAt": "2026-12-10"
+    },
+    {
       "id": "SOE262",
       "title": "人力资源社会保障部等5部门联...",
       "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261126_601260.html",
-      "status": "open",
-      "updatedAt": "2026-11-27"
-    },
-    {
-      "id": "SOE263",
-      "title": "人力资源社会保障部职业能力司...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261126_601255.html",
       "status": "open",
       "updatedAt": "2026-11-27"
     },
@@ -262,6 +253,51 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261202_601959.html",
       "status": "open",
       "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "SOE276",
+      "title": "图说政策 优化城乡社区岗位吸...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261208_602577.html",
+      "status": "open",
+      "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "SOE277",
+      "title": "源头管控、健全预警机制……加...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261209_602775.html",
+      "status": "open",
+      "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "SOE216",
+      "title": "中国航空工业集团审计派出机构2026年社招、校招正式启动",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/EMKGbem3gYUWO3M5yrCy_Q",
+      "status": "open",
+      "updatedAt": "2026-10-29"
+    },
+    {
+      "id": "SOE260",
+      "title": "【新思想引领新征程】为劳动者...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261125_600913.html",
+      "status": "open",
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "SOE263",
+      "title": "人力资源社会保障部职业能力司...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261126_601255.html",
+      "status": "open",
+      "updatedAt": "2026-11-27"
     },
     {
       "id": "SOE261",
@@ -413,42 +449,6 @@
       "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
       "url": "https://mp.weixin.qq.com/s/prHNPJops2iju2RzyntE1A",
-      "status": "open",
-      "updatedAt": "2026-11-13"
-    },
-    {
-      "id": "SOE198",
-      "title": "通用技术集团2027届校园招聘正式启动",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/dLRcfHNin7feqe0_34XeEQ",
-      "status": "open",
-      "updatedAt": "2026-10-14"
-    },
-    {
-      "id": "SOE245",
-      "title": "为中奥友好战略伙伴关系注入民...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261116_599494.html",
-      "status": "open",
-      "updatedAt": "2026-11-17"
-    },
-    {
-      "id": "SOE241",
-      "title": "健全法规制度体系 维护技能人...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/u9N7iXlk5cOnhIvEE4WRzA",
-      "status": "open",
-      "updatedAt": "2026-11-13"
-    },
-    {
-      "id": "SOE242",
-      "title": "加强技能人才评价立法 夯实人...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/C7bC9wLCuKc0YGZ5AOP24g",
       "status": "open",
       "updatedAt": "2026-11-13"
     }
