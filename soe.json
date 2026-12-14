@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 15:11",
+  "generatedAt": "2026-12-14 10:53",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -73,15 +73,6 @@
       "url": "https://mp.weixin.qq.com/s/t3PHu-QplNsL9FdhOY3upw",
       "status": "open",
       "updatedAt": "2026-11-10"
-    },
-    {
-      "id": "SOE217",
-      "title": "中国石化集团资本有限公司2026年度公开招聘公告",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/TCrFBjZt1MkugPy_wGLs8A",
-      "status": "open",
-      "updatedAt": "2026-10-30"
     },
     {
       "id": "SOE274",
@@ -192,6 +183,15 @@
       "updatedAt": "2026-12-07"
     },
     {
+      "id": "SOE278",
+      "title": "中国有研所属有研鼎盛投资发展有限公司公开招聘",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36311013/content.html",
+      "status": "open",
+      "updatedAt": "2026-12-14"
+    },
+    {
       "id": "SOE220",
       "title": "中国稀土集团2027届秋季校园招聘",
       "tag": "国企·央企",
@@ -271,6 +271,15 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261209_602775.html",
       "status": "open",
       "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "SOE217",
+      "title": "中国石化集团资本有限公司2026年度公开招聘公告",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/TCrFBjZt1MkugPy_wGLs8A",
+      "status": "open",
+      "updatedAt": "2026-10-30"
     },
     {
       "id": "SOE216",
@@ -440,15 +449,6 @@
       "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
       "url": "https://mp.weixin.qq.com/s/IJhGYZrPBgUFAyvKUFdooA",
-      "status": "open",
-      "updatedAt": "2026-11-13"
-    },
-    {
-      "id": "SOE243",
-      "title": "范评价机构管理 筑牢技能评价...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/prHNPJops2iju2RzyntE1A",
       "status": "open",
       "updatedAt": "2026-11-13"
     }
