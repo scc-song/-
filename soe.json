@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 01:34",
+  "generatedAt": "2026-12-16 16:15",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -66,6 +66,15 @@
       "updatedAt": "2026-11-20"
     },
     {
+      "id": "SOE279",
+      "title": "中国旅游集团总部岗位招聘",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/aKtK3sIeEytbsMmKiq2jyA",
+      "status": "open",
+      "updatedAt": "2026-12-16"
+    },
+    {
       "id": "SOE234",
       "title": "中国物流所属华贸物流总会计师公开招聘",
       "tag": "招聘公告",
@@ -73,15 +82,6 @@
       "url": "https://mp.weixin.qq.com/s/t3PHu-QplNsL9FdhOY3upw",
       "status": "open",
       "updatedAt": "2026-11-10"
-    },
-    {
-      "id": "SOE217",
-      "title": "中国石化集团资本有限公司2026年度公开招聘公告",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/TCrFBjZt1MkugPy_wGLs8A",
-      "status": "open",
-      "updatedAt": "2026-10-30"
     },
     {
       "id": "SOE274",
@@ -273,6 +273,15 @@
       "updatedAt": "2026-12-10"
     },
     {
+      "id": "SOE217",
+      "title": "中国石化集团资本有限公司2026年度公开招聘公告",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/TCrFBjZt1MkugPy_wGLs8A",
+      "status": "open",
+      "updatedAt": "2026-10-30"
+    },
+    {
       "id": "SOE266",
       "title": "中国诚通控股集团有限公司招聘",
       "tag": "国企·央企",
@@ -442,15 +451,6 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261116_599525.html",
       "status": "open",
       "updatedAt": "2026-11-17"
-    },
-    {
-      "id": "SOE240",
-      "title": "以职业标准体系统领技能人才评...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/IJhGYZrPBgUFAyvKUFdooA",
-      "status": "open",
-      "updatedAt": "2026-11-13"
     }
   ]
 }
