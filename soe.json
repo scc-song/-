@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17 11:52",
+  "generatedAt": "2026-12-17 20:03",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -201,6 +201,15 @@
       "updatedAt": "2026-12-14"
     },
     {
+      "id": "SOE220",
+      "title": "中国稀土集团2027届秋季校园招聘",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "http://www.job.mohrss.gov.cn:80/zdqyzpxx/173121.jhtml",
+      "status": "open",
+      "updatedAt": "2026-11-02"
+    },
+    {
       "id": "SOE269",
       "title": "人力资源社会保障部 教育部联...",
       "tag": "招聘公告",
@@ -271,15 +280,6 @@
       "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36294960/content.html",
       "status": "open",
       "updatedAt": "2026-12-07"
-    },
-    {
-      "id": "SOE220",
-      "title": "中国稀土集团2027届秋季校园招聘",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "http://www.job.mohrss.gov.cn:80/zdqyzpxx/173121.jhtml",
-      "status": "open",
-      "updatedAt": "2026-11-02"
     },
     {
       "id": "SOE217",
