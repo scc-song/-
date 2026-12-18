@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18 05:36",
+  "generatedAt": "2026-12-18 11:08",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -147,13 +147,13 @@
       "updatedAt": "2026-12-08"
     },
     {
-      "id": "SOE264",
-      "title": "最高人民法院发布人民法院治理...",
+      "id": "SOE281",
+      "title": "王晓萍赴新疆调研",
       "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/T1VNojwdQxyALOLnR_0GoA?poc_token=HA9oD2ujJrpcc_O_yQomcBI04_7Do6nl2_nxOipu",
+      "url": "https://mp.weixin.qq.com/s/O0eW2tQtCuk2hz7SCWjO5Q",
       "status": "open",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-18"
     },
     {
       "id": "SOE225",
@@ -219,6 +219,15 @@
       "updatedAt": "2026-12-04"
     },
     {
+      "id": "SOE282",
+      "title": "人力资源社会保障部、财政部开...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261216_603560.html",
+      "status": "open",
+      "updatedAt": "2026-12-18"
+    },
+    {
       "id": "SOE270",
       "title": "人力资源社会保障部流动管理司...",
       "tag": "招聘公告",
@@ -235,15 +244,6 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261208_602689.html",
       "status": "open",
       "updatedAt": "2026-12-10"
-    },
-    {
-      "id": "SOE262",
-      "title": "人力资源社会保障部等5部门联...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261126_601260.html",
-      "status": "open",
-      "updatedAt": "2026-11-27"
     },
     {
       "id": "SOE267",
@@ -271,6 +271,24 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261209_602775.html",
       "status": "open",
       "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "SOE264",
+      "title": "最高人民法院发布人民法院治理...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/T1VNojwdQxyALOLnR_0GoA?poc_token=HA9oD2ujJrpcc_O_yQomcBI04_7Do6nl2_nxOipu",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "SOE262",
+      "title": "人力资源社会保障部等5部门联...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261126_601260.html",
+      "status": "open",
+      "updatedAt": "2026-11-27"
     },
     {
       "id": "SOE271",
@@ -431,24 +449,6 @@
       "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
       "url": "https://mp.weixin.qq.com/s/WCW-2jzW6FqQJSQJUOk2LA",
-      "status": "open",
-      "updatedAt": "2026-11-18"
-    },
-    {
-      "id": "SOE250",
-      "title": "稳岗返还、扩岗补助怎么便捷办...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261118_599778.html",
-      "status": "open",
-      "updatedAt": "2026-11-19"
-    },
-    {
-      "id": "SOE248",
-      "title": "技能人才评价先把规矩立起来",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261117_599631.html",
       "status": "open",
       "updatedAt": "2026-11-18"
     }
