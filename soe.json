@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 11:03",
+  "generatedAt": "2026-12-21 21:47",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -165,15 +165,6 @@
       "updatedAt": "2026-11-04"
     },
     {
-      "id": "SOE265",
-      "title": "规范工程技术人员继续教育机构...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/-pC5KhF0zOAs5ZDYlLbdFw",
-      "status": "open",
-      "updatedAt": "2026-12-02"
-    },
-    {
       "id": "SOE253",
       "title": "通用技术资产公司纪检审计风控部公开招聘",
       "tag": "国企·央企",
@@ -246,13 +237,13 @@
       "updatedAt": "2026-12-10"
     },
     {
-      "id": "SOE267",
-      "title": "图说《关于推进技工教育高质量...",
+      "id": "SOE283",
+      "title": "加强民生保障，促进共同富裕—...",
       "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261202_601959.html",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261218_603849.html",
       "status": "open",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-21"
     },
     {
       "id": "SOE276",
@@ -264,6 +255,15 @@
       "updatedAt": "2026-12-10"
     },
     {
+      "id": "SOE284",
+      "title": "推行工学一体，打造技工教育特...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261218_603848.html",
+      "status": "open",
+      "updatedAt": "2026-12-21"
+    },
+    {
       "id": "SOE277",
       "title": "源头管控、健全预警机制……加...",
       "tag": "招聘公告",
@@ -271,6 +271,24 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261209_602775.html",
       "status": "open",
       "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "SOE265",
+      "title": "规范工程技术人员继续教育机构...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/-pC5KhF0zOAs5ZDYlLbdFw",
+      "status": "open",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "SOE267",
+      "title": "图说《关于推进技工教育高质量...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261202_601959.html",
+      "status": "open",
+      "updatedAt": "2026-12-03"
     },
     {
       "id": "SOE264",
@@ -433,24 +451,6 @@
       "url": "https://mp.weixin.qq.com/s/DA5R4VOf5Avzgjx-ojPIsQ",
       "status": "open",
       "updatedAt": "2026-11-19"
-    },
-    {
-      "id": "SOE255",
-      "title": "管理服务跟上 新就业群体安心...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261123_600203.html",
-      "status": "open",
-      "updatedAt": "2026-11-24"
-    },
-    {
-      "id": "SOE247",
-      "title": "谌贻琴在陕西调研",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/WCW-2jzW6FqQJSQJUOk2LA",
-      "status": "open",
-      "updatedAt": "2026-11-18"
     }
   ]
 }
