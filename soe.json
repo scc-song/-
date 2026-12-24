@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 06:24",
+  "generatedAt": "2026-12-24 12:03",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -111,6 +111,15 @@
       "updatedAt": "2026-11-11"
     },
     {
+      "id": "SOE286",
+      "title": "中建科工2027届校园招聘",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/2Bi3AFafD_fVIBf8eMj35Q",
+      "status": "open",
+      "updatedAt": "2026-12-24"
+    },
+    {
       "id": "SOE224",
       "title": "国家数据集团2026年社会招聘",
       "tag": "国企·央企",
@@ -118,15 +127,6 @@
       "url": "https://mp.weixin.qq.com/s/IP4e5JRJ2_5B1D3hA92R3w",
       "status": "open",
       "updatedAt": "2026-11-04"
-    },
-    {
-      "id": "SOE222",
-      "title": "国家数据集团2027届秋季校园招聘正式启动",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/KJ-LBuAeWFTDt5QgIh_h4Q",
-      "status": "open",
-      "updatedAt": "2026-11-03"
     },
     {
       "id": "SOE231",
@@ -271,6 +271,15 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261209_602775.html",
       "status": "open",
       "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "SOE222",
+      "title": "国家数据集团2027届秋季校园招聘正式启动",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/KJ-LBuAeWFTDt5QgIh_h4Q",
+      "status": "open",
+      "updatedAt": "2026-11-03"
     },
     {
       "id": "SOE220",
@@ -442,15 +451,6 @@
       "url": "https://mp.weixin.qq.com/s/ucHB5HLeHJRqgWcyQ5MvCg",
       "status": "open",
       "updatedAt": "2026-10-22"
-    },
-    {
-      "id": "SOE254",
-      "title": "从消费、项目到新质生产力，全...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/3Av5NLibG-rhGQr-xyN8fg",
-      "status": "open",
-      "updatedAt": "2026-11-24"
     }
   ]
 }
