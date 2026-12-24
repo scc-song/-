@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-24 12:03",
+  "generatedAt": "2026-12-24 20:56",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
-    {
-      "id": "SOE268",
-      "title": "一图看懂｜从技能、服务、增收...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/QhEP02SFkIibhSR8_DG6Bg",
-      "status": "open",
-      "updatedAt": "2026-12-04"
-    },
     {
       "id": "SOE280",
       "title": "中国一汽2027全球博士招聘正式启动",
@@ -183,6 +174,15 @@
       "updatedAt": "2026-11-06"
     },
     {
+      "id": "SOE287",
+      "title": "2026年全国杰出专业技术人才和...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261223_604323.html",
+      "status": "open",
+      "updatedAt": "2026-12-24"
+    },
+    {
       "id": "SOE278",
       "title": "中国有研所属有研鼎盛投资发展有限公司公开招聘",
       "tag": "国企·央企",
@@ -201,15 +201,6 @@
       "updatedAt": "2026-12-23"
     },
     {
-      "id": "SOE269",
-      "title": "人力资源社会保障部 教育部联...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261202_601986.html",
-      "status": "open",
-      "updatedAt": "2026-12-04"
-    },
-    {
       "id": "SOE282",
       "title": "人力资源社会保障部、财政部开...",
       "tag": "招聘公告",
@@ -217,15 +208,6 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261216_603560.html",
       "status": "open",
       "updatedAt": "2026-12-18"
-    },
-    {
-      "id": "SOE270",
-      "title": "人力资源社会保障部流动管理司...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261202_601982.html",
-      "status": "open",
-      "updatedAt": "2026-12-04"
     },
     {
       "id": "SOE275",
@@ -271,6 +253,51 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261209_602775.html",
       "status": "open",
       "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "SOE288",
+      "title": "礼赞时代英才 汇聚奋进动能",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261223_604338.html",
+      "status": "open",
+      "updatedAt": "2026-12-24"
+    },
+    {
+      "id": "SOE289",
+      "title": "让一切创新源泉充分涌流 ——...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261223_604334.html",
+      "status": "open",
+      "updatedAt": "2026-12-24"
+    },
+    {
+      "id": "SOE268",
+      "title": "一图看懂｜从技能、服务、增收...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/QhEP02SFkIibhSR8_DG6Bg",
+      "status": "open",
+      "updatedAt": "2026-12-04"
+    },
+    {
+      "id": "SOE269",
+      "title": "人力资源社会保障部 教育部联...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261202_601986.html",
+      "status": "open",
+      "updatedAt": "2026-12-04"
+    },
+    {
+      "id": "SOE270",
+      "title": "人力资源社会保障部流动管理司...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261202_601982.html",
+      "status": "open",
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "SOE222",
@@ -424,33 +451,6 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261124_600678.html",
       "status": "open",
       "updatedAt": "2026-11-26"
-    },
-    {
-      "id": "SOE258",
-      "title": "社保基金监督将形成完整链条—...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261124_600674.html",
-      "status": "open",
-      "updatedAt": "2026-11-26"
-    },
-    {
-      "id": "SOE259",
-      "title": "立足四个聚焦 奋力推进高质量...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "http://www.job.mohrss.gov.cn:80/rdzx/173483.jhtml",
-      "status": "open",
-      "updatedAt": "2026-11-26"
-    },
-    {
-      "id": "SOE204",
-      "title": "中国数联2027届校园招聘正式启动",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/ucHB5HLeHJRqgWcyQ5MvCg",
-      "status": "open",
-      "updatedAt": "2026-10-22"
     }
   ]
 }
