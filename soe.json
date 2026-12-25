@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 06:19",
+  "generatedAt": "2026-12-25 11:49",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -156,6 +156,15 @@
       "updatedAt": "2026-11-04"
     },
     {
+      "id": "SOE290",
+      "title": "稳定和扩大生活性服务业就业规...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/Fxz3PwitDdk1VUYhOU5XxA",
+      "status": "open",
+      "updatedAt": "2026-12-25"
+    },
+    {
       "id": "SOE253",
       "title": "通用技术资产公司纪检审计风控部公开招聘",
       "tag": "国企·央企",
@@ -210,13 +219,13 @@
       "updatedAt": "2026-12-18"
     },
     {
-      "id": "SOE275",
-      "title": "人力资源社会保障部等16部门印...",
+      "id": "SOE291",
+      "title": "人力资源社会保障部开展2027年...",
       "tag": "招聘公告",
       "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261208_602689.html",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261224_604434.html",
       "status": "open",
-      "updatedAt": "2026-12-10"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "SOE283",
@@ -226,15 +235,6 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261218_603849.html",
       "status": "open",
       "updatedAt": "2026-12-21"
-    },
-    {
-      "id": "SOE276",
-      "title": "图说政策 优化城乡社区岗位吸...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261208_602577.html",
-      "status": "open",
-      "updatedAt": "2026-12-10"
     },
     {
       "id": "SOE284",
@@ -271,6 +271,24 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261223_604334.html",
       "status": "open",
       "updatedAt": "2026-12-24"
+    },
+    {
+      "id": "SOE275",
+      "title": "人力资源社会保障部等16部门印...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261208_602689.html",
+      "status": "open",
+      "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "SOE276",
+      "title": "图说政策 优化城乡社区岗位吸...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261208_602577.html",
+      "status": "open",
+      "updatedAt": "2026-12-10"
     },
     {
       "id": "SOE268",
@@ -433,24 +451,6 @@
       "url": "https://mp.weixin.qq.com/s/f8j44KAJuTkcQa93Q1yysQ",
       "status": "open",
       "updatedAt": "2026-10-26"
-    },
-    {
-      "id": "SOE203",
-      "title": "中国建研院2027校园招聘启动",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/D6vtx0ehlfKcgmqtiToK8Q",
-      "status": "open",
-      "updatedAt": "2026-10-22"
-    },
-    {
-      "id": "SOE257",
-      "title": "“培养更多高技能人才和大国工...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261124_600678.html",
-      "status": "open",
-      "updatedAt": "2026-11-26"
     }
   ]
 }
