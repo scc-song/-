@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 12:05",
+  "generatedAt": "2026-12-30 21:23",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -219,6 +219,60 @@
       "updatedAt": "2026-12-25"
     },
     {
+      "id": "SOE296",
+      "title": "护劳动者心安 让奋斗者踏实",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261229_604869.html",
+      "status": "open",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "SOE297",
+      "title": "稳定就业大局 守护万家灯火",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261229_604873.html",
+      "status": "open",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "SOE298",
+      "title": "织密保障网 惠及千万家",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261229_604871.html",
+      "status": "open",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "SOE299",
+      "title": "聚焦人力资源开发 激荡人才发...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261229_604870.html",
+      "status": "open",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "SOE292",
+      "title": "聚焦群众急难愁盼 扎实办好民...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261225_604549.html",
+      "status": "open",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "SOE293",
+      "title": "谌贻琴在湖北调研时强调 强化...",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261225_604550.html",
+      "status": "open",
+      "updatedAt": "2026-12-28"
+    },
+    {
       "id": "SOE283",
       "title": "加强民生保障，促进共同富裕—...",
       "tag": "招聘公告",
@@ -246,15 +300,6 @@
       "updatedAt": "2026-12-24"
     },
     {
-      "id": "SOE292",
-      "title": "聚焦群众急难愁盼 扎实办好民...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261225_604549.html",
-      "status": "open",
-      "updatedAt": "2026-12-28"
-    },
-    {
       "id": "SOE289",
       "title": "让一切创新源泉充分涌流 ——...",
       "tag": "招聘公告",
@@ -262,15 +307,6 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261223_604334.html",
       "status": "open",
       "updatedAt": "2026-12-24"
-    },
-    {
-      "id": "SOE293",
-      "title": "谌贻琴在湖北调研时强调 强化...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202612/t20261225_604550.html",
-      "status": "open",
-      "updatedAt": "2026-12-28"
     },
     {
       "id": "SOE221",
@@ -415,42 +451,6 @@
       "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36294960/content.html",
       "status": "open",
       "updatedAt": "2026-12-07"
-    },
-    {
-      "id": "SOE217",
-      "title": "中国石化集团资本有限公司2026年度公开招聘公告",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/TCrFBjZt1MkugPy_wGLs8A",
-      "status": "open",
-      "updatedAt": "2026-10-30"
-    },
-    {
-      "id": "SOE266",
-      "title": "中国诚通控股集团有限公司招聘",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c36273764/content.html",
-      "status": "open",
-      "updatedAt": "2026-12-03"
-    },
-    {
-      "id": "SOE216",
-      "title": "中国航空工业集团审计派出机构2026年社招、校招正式启动",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/EMKGbem3gYUWO3M5yrCy_Q",
-      "status": "open",
-      "updatedAt": "2026-10-29"
-    },
-    {
-      "id": "SOE260",
-      "title": "【新思想引领新征程】为劳动者...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261125_600913.html",
-      "status": "open",
-      "updatedAt": "2026-11-26"
     }
   ]
 }
