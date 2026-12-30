@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 06:55",
+  "generatedAt": "2026-12-30 12:05",
   "note": "自动抓取自中国公共招聘网·重点行业等官方渠道；url 均为官方公告页直达链接（点击无中间跳转）。status 默认 open（可投递），updatedAt 为抓取日期。后台定时任务每 6 小时重新抓取并更新本文件，访客 30 秒内自动看到最新公告。",
   "announcements": [
     {
@@ -12,6 +12,15 @@
       "updatedAt": "2026-12-17"
     },
     {
+      "id": "SOE295",
+      "title": "中国东方航空2027全球校园招聘东航维修机务类职位热招中",
+      "tag": "招聘公告",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/OuAIvk1QY2VTA72zOBhAEQ",
+      "status": "open",
+      "updatedAt": "2026-12-30"
+    },
+    {
       "id": "SOE227",
       "title": "中国储备粮管理集团有限公司2027年度校园招聘公告",
       "tag": "国企·央企",
@@ -19,15 +28,6 @@
       "url": "https://mp.weixin.qq.com/s/oJt-TI3D8EU-Yj8mZeWqKQ",
       "status": "open",
       "updatedAt": "2026-11-05"
-    },
-    {
-      "id": "SOE221",
-      "title": "中国农业发展集团有限公司2027届校园招聘公告",
-      "tag": "国企·央企",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://mp.weixin.qq.com/s/rkcpZAt-AafGz6pX9NiflQ",
-      "status": "open",
-      "updatedAt": "2026-11-03"
     },
     {
       "id": "SOE251",
@@ -273,6 +273,15 @@
       "updatedAt": "2026-12-28"
     },
     {
+      "id": "SOE221",
+      "title": "中国农业发展集团有限公司2027届校园招聘公告",
+      "tag": "国企·央企",
+      "source": "中国公共招聘网·重点行业",
+      "url": "https://mp.weixin.qq.com/s/rkcpZAt-AafGz6pX9NiflQ",
+      "status": "open",
+      "updatedAt": "2026-11-03"
+    },
+    {
       "id": "SOE281",
       "title": "王晓萍赴新疆调研",
       "tag": "招聘公告",
@@ -442,15 +451,6 @@
       "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261125_600913.html",
       "status": "open",
       "updatedAt": "2026-11-26"
-    },
-    {
-      "id": "SOE263",
-      "title": "人力资源社会保障部职业能力司...",
-      "tag": "招聘公告",
-      "source": "中国公共招聘网·重点行业",
-      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/rsxw/202611/t20261126_601255.html",
-      "status": "open",
-      "updatedAt": "2026-11-27"
     }
   ]
 }
